@@ -91,6 +91,7 @@ body {
 
 #plane {
     z-index: -1;
+    top: 800px;
     animation: fly 3s linear infinite;
     
 
@@ -98,11 +99,11 @@ body {
 
 @keyframes fly {
     0% {
-
+        
     }
 
     100% {
-        translate: -1000px -400px;
+        translate: -1500px -600px;
         
     }
 }
